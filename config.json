@@ -21,9 +21,9 @@
     "v": 1,
     "kdf": "PBKDF2-SHA256",
     "iter": 600000,
-    "salt": "235c9NHA84qyfv+xF4mVHg==",
-    "iv": "VBH0SGc+yyGxDgU0",
-    "ct": "BFlFLfVFKhAEmg2ODfCqf4AWkHXhNlo/X9TqLlpCmazokCa9UkpMqWnHwMyE9T1XQJwIx61wjOReRR7wOfBDB/qNHjUzbiQpG1csoRHcoHS2QrKslZ/1arUiTjWkIZX+Ul0Y7dsk5tdv9iIwYQ=="
+    "salt": "RjUt6h+N7DbnZHM/Kca9bw==",
+    "iv": "nkPH5lQm5Dxsfb9J",
+    "ct": "hzlyfTSh4kM/2nNB3LUK0y07gaDzWhqoKoKn6itspnmBniUQGnapdXHyVKs5Bcz4ZEmYBhjhaDvbhLSPGHlCiPGKd9kIYDfOux3y3m+qLW3gABBqFcq9hqz9Dd5RL1QlZLNGhZ+pxh1/3YZbMw=="
   },
   "teacherKey": {
     "v": 1,
